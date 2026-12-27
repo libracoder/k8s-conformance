@@ -1,0 +1,10 @@
+vendor: Canestack Inc
+name: Kiri
+version: v0.3.4
+website_url: https://runkiri.com/
+repo_url: https://github.com/libracoder/kiri
+documentation_url: https://docs.runkiri.com/
+product_logo_url: https://runkiri.com/brand/assets/kiri-logo-on-light.svg
+type: distribution
+description: "Small, fast container runtime and local Kubernetes distribution on macOS, Windows, and Linux."
+contact_email_address: kiri@canestack.com
